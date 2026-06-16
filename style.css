@@ -1,0 +1,108 @@
+/* Configurações Globais (Reset) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Estilização do Cabeçalho */
+.site-header {
+    background-color: #1e293b; /* Azul escuro/grafite tecnológico */
+    color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Container para alinhar e organizar o conteúdo */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Título Principal */
+.site-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f8fafc;
+}
+
+/* Menu que segura os botões */
+.nav-menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; /* Garante que os botões quebrem de linha em telas pequenas */
+    justify-content: center;
+}
+
+/* Estilo Base dos Botões de Encaminhamento */
+.nav-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 22px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Botão 1: Programação (Tom Azul) */
+.btn-prog {
+    background-color: #0284c7;
+    color: white;
+    border: 2px solid #0284c7;
+}
+
+.btn-prog:hover {
+    background-color: transparent;
+    color: #0284c7;
+}
+
+/* Botão 2: Robótica (Tom Laranja/Cobre Industrial) */
+.btn-robo {
+    background-color: #f97316;
+    color: white;
+    border: 2px solid #f97316;
+}
+
+.btn-robo:hover {
+    background-color: transparent;
+    color: #f97316;
+}
+
+/* Botão 3: Física e Tecnociência (Tom Verde/Científico) */
+.btn-fisica {
+    background-color: #10b981;
+    color: white;
+    border: 2px solid #10b981;
+}
+
+.btn-fisica:hover {
+    background-color: transparent;
+    color: #10b981;
+}
+
+/* Responsividade Básica para Celulares */
+@media (max-width: 600px) {
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+    .nav-btn {
+        width: 100%;
+    }
+}
